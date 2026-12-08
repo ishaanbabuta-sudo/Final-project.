@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brew Clan Coffee | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a class="brand" href="index.html">Brew Clan</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="products.html">Our coffee</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>Contact us</h1>
+      <div class="two-columns">
+
+        <div>
+          
+          <h2>Find us</h2>
+          <p><strong>Address:</strong>address</p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/91XXXXXXXXXX">Message us</a></p>
+          <p><strong>Email:</strong> <a href="mailto:EMAIL@example.com">EMAIL@example.com</a></p>
+          <p><strong>Instagram:</strong> <a href="https://www.instagram.com/">add handle</a></p>
+
+          <h2>Opening hours</h2>
+          <table>
+            <tr><th>Day</th><th>Hours</th></tr>
+            <tr><td>Monday to Friday</td><td>add hours</td></tr>
+            <tr><td>Saturday</td><td>add hours</td></tr>
+            <tr><td>Sunday</td><td>add hours</td></tr>
+          </table>
+        </div>
+
+        <div>
+          <h2>Send an enquiry</h2>
+          
+          <form id="enquiry-form" action="mailto:EMAIL@example.com" method="post" enctype="text/plain" onsubmit="return checkForm()">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="coffee">Coffee (optional)</label>
+            <input type="text" id="coffee" name="coffee" placeholder="e.g. Cold brew">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <p id="error-message"></p>
+            <button type="submit">Send enquiry</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Brew Clan Coffee. Website built as a course project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

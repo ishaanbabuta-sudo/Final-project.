@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brew Clan Coffee | Our coffee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a class="brand" href="index.html">Brew Clan</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="products.html">Our coffee</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>Our coffee</h1>
+      <p>Pick a coffee, then message us to order.</p>
+
+      
+      <p>
+        <button onclick="showCategory('all')">All</button>
+        <button onclick="showCategory('hot')">Hot</button>
+        <button onclick="showCategory('cold')">Cold</button>
+        <button onclick="showCategory('beans')">Beans</button>
+      </p>
+
+      <div class="category" id="hot">
+      <h2>Hot</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Espresso</h3>
+          <p>Short, strong and rich.</p>
+          <p><span class="price">Rs. 149</span></p>
+        </article>
+        <article class="card">
+          <h3>Cappuccino</h3>
+          <p>Espresso with steamed milk and foam.</p>
+          <p><span class="price">Rs. 199</span></p>
+        </article>
+        <article class="card">
+          <h3>Latte</h3>
+          <p>Smooth and milky, easy to sip.</p>
+          <p><span class="price">Rs. 249</span></p>
+        </article>
+      </div>
+      </div>
+
+      <div class="category" id="cold">
+      <h2>Cold</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Cold brew</h3>
+          <p>Steeped slowly, served over ice.</p>
+          <p><span class="price">Rs. 299</span></p>
+        </article>
+        <article class="card">
+          <h3>Iced latte</h3>
+          <p>Espresso and cold milk over ice.</p>
+          <p><span class="price">Rs. 349</span></p>
+        </article>
+      </div>
+      </div>
+
+      <div class="category" id="beans">
+      <h2>Beans</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Coffee beans</h3>
+          <p>Take our coffee home.</p>
+          <p><span class="price">Rs. 399</span></p>
+        </article>
+      </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <h2>How to order</h2>
+      <ol>
+        <li>Choose your coffee from the list above.</li>
+        <li>Message us on WhatsApp or use the form on the contact page.</li>
+        <li>Collect your order or ask about delivery.</li>
+      </ol>
+      <a class="button" href="contact.html">Contact us to order</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Brew Clan Coffee. Website built as a course project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
